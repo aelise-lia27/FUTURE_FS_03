@@ -1,5 +1,5 @@
 import { ArrowRight, MessageCircle } from 'lucide-react';
-import heroImage from '../assets/images/hero-img.jpg';
+import heroImage from '../assets/images/hero-img.webp';
 import { whatsappLink } from '../data/content';
 
 export default function Hero() {

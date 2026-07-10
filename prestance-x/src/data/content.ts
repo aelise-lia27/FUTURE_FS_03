@@ -1,9 +1,9 @@
-import chemise from '../assets/images/chemise.jpg';
-import pantalon from '../assets/images/pantalon.jpg';
-import completVeste from '../assets/images/completVeste.jpg';
-import cardigan from '../assets/images/completVeste.jpg';
-import chaussure from '../assets/images/chaussure.jpg';
-import tie from '../assets/images/hero-img.jpg';
+import chemise from '../assets/images/chemise.webp';
+import pantalon from '../assets/images/pantalon.webp';
+import completVeste from '../assets/images/completVeste.webp';
+import cardigan from '../assets/images/completVeste.webp';
+import chaussure from '../assets/images/chaussure.webp';
+import tie from '../assets/images/hero-img.webp';
 
 export const BRAND = {
   name: 'Prestance X',

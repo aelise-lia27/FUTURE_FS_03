@@ -1,6 +1,6 @@
 import { Check } from 'lucide-react';
 import { useReveal } from '../hooks/useReveal';
-import completVeste from '../assets/images/completVeste.jpg';
+import completVeste from '../assets/images/completVeste.webp';
 
 
 const PILLARS = [
